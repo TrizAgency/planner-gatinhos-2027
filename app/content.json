@@ -1,0 +1,183 @@
+{
+  "hero": {
+    "label": "Planner 2027 para quem cuida de gatos",
+    "title": "O ano dos seus gatos, organizado em um só lugar",
+    "intro": "Vacinas, consultas, alimentação, gastos, brincadeiras e as primeiras vezes de 2027, mês a mês. Para imprimir em A4 ou A5, ou para usar no tablet com abas e links.",
+    "checks": [
+      "✓ Acesso imediato",
+      "✓ 146 páginas",
+      "✓ Arquivo para impressão e digital"
+    ]
+  },
+  "benefits": [
+    {
+      "title": "Saúde em dia",
+      "text": "Vacinas, antiparasitários, consultas, exames, medicamentos e peso, com as datas e o que o veterinário orientou."
+    },
+    {
+      "title": "Alimentação sob controle",
+      "text": "Plano alimentar, novos alimentos testados e o que eles amam (ou recusam)."
+    },
+    {
+      "title": "Rotina e enriquecimento",
+      "text": "Hábitos da semana, brincadeiras e ideias para deixar a casa mais interessante para eles."
+    },
+    {
+      "title": "Gastos organizados",
+      "text": "Controle mês a mês, lista de reposição e uma reserva para emergências."
+    },
+    {
+      "title": "Passeios e viagens",
+      "text": "Checklist de viagem, adaptação à caixa e ao carro e diário de passeios."
+    },
+    {
+      "title": "Memórias do ano",
+      "text": "Foto do mês, primeiras vezes, conquistas e uma carta para 2028."
+    }
+  ],
+  "parts": [
+    {
+      "number": "01",
+      "title": "Sobre os gatos",
+      "count": "6 páginas",
+      "text": "Ficha de cada gato, jeito de ser, plano alimentar, favoritos, enriquecimento da casa e contatos de emergência."
+    },
+    {
+      "number": "02",
+      "title": "Visão do ano",
+      "count": "3 páginas",
+      "text": "Calendário 2027 com feriados e datas felinas, datas importantes e metas do ano."
+    },
+    {
+      "number": "03",
+      "title": "Mês a mês",
+      "count": "108 páginas",
+      "text": "Para cada mês: calendário, 5 semanas sem data, alimentação, gastos e a foto do mês."
+    },
+    {
+      "number": "04",
+      "title": "Registros de saúde",
+      "count": "7 páginas",
+      "text": "Vacinas, antiparasitários, consultas, exames, medicamentos, peso e histórico."
+    },
+    {
+      "number": "05",
+      "title": "Bem-estar e viagens",
+      "count": "8 páginas",
+      "text": "Brincadeiras, treino, comportamento, checklist de viagem, hospedagens, caixa e carro e diário de passeios."
+    },
+    {
+      "number": "06",
+      "title": "Financeiro do ano",
+      "count": "3 páginas",
+      "text": "Lista de reposição, reserva para emergências e resumo dos gastos do ano."
+    },
+    {
+      "number": "07",
+      "title": "Fechamento do ano",
+      "count": "4 páginas",
+      "text": "Primeiras vezes, conquistas, retrospectiva 2027 e uma carta para 2028."
+    },
+    {
+      "number": "08",
+      "title": "Anotações",
+      "count": "2 páginas",
+      "text": "Páginas pautadas e pontilhadas para o que mais você quiser."
+    }
+  ],
+  "monthly": [
+    "Calendário do mês com foco e lembretes de cuidado",
+    "5 semanas para planejar, com hábitos da semana",
+    "Alimentação do mês",
+    "Gastos do mês",
+    "Foto do mês, para guardar uma lembrança"
+  ],
+  "formats": [
+    {
+      "label": "A4 e A5",
+      "title": "Para imprimir",
+      "text": "Arquivos em A4 e A5 para imprimir em casa ou na gráfica. Fica lindo em fichário, espiral ou encadernado."
+    },
+    {
+      "label": "Menos tinta",
+      "title": "Versão econômica",
+      "text": "Fundo branco e caixas só com contorno, para gastar bem menos tinta na impressão."
+    },
+    {
+      "label": "Goodnotes e similares",
+      "title": "Digital com abas",
+      "text": "Para Goodnotes, Notability e outros apps. Abas laterais, links em todas as páginas e arquivo leve, que importa sem travar."
+    }
+  ],
+  "bonuses": [
+    {
+      "label": "Bônus 1",
+      "title": "Adesivos digitais",
+      "text": "As ilustrações para decorar o planner no tablet."
+    },
+    {
+      "label": "Bônus 2",
+      "title": "Guia de uso",
+      "text": "Passo a passo para imprimir do jeito certo e para importar no Goodnotes."
+    }
+  ],
+  "includes": [
+    "Planner completo, com 146 páginas",
+    "Arquivos para imprimir em A4 e A5",
+    "Versão econômica, que gasta menos tinta",
+    "Versão digital com abas e links, para Goodnotes e similares",
+    "Bônus: adesivos digitais",
+    "Bônus: guia de uso"
+  ],
+  "faq": [
+    {
+      "question": "Como eu recebo o planner?",
+      "answer": "Logo depois da compra, você recebe por e-mail o acesso aos arquivos em PDF para baixar."
+    },
+    {
+      "question": "Serve para quem tem mais de um gato?",
+      "answer": "Sim. As páginas com o ícone de pata são por gato: imprima uma para cada um ou duplique a página no app."
+    },
+    {
+      "question": "O planner tem datas?",
+      "answer": "O calendário do ano e os meses são de 2027. As semanas não têm data, para você usar no seu ritmo."
+    },
+    {
+      "question": "Em quais apps a versão digital funciona?",
+      "answer": "Em apps de anotação que abrem PDF, como Goodnotes e Notability. As abas e os links funcionam dentro do app."
+    },
+    {
+      "question": "Posso imprimir mais de uma vez?",
+      "answer": "Pode imprimir quantas vezes quiser para uso pessoal."
+    },
+    {
+      "question": "O planner substitui o veterinário?",
+      "answer": "Não. Ele ajuda a organizar e registrar o que o veterinário orienta, mas não substitui o acompanhamento profissional."
+    },
+    {
+      "question": "E se eu não gostar?",
+      "answer": "Você tem 7 dias de garantia para pedir o reembolso pela Kiwify."
+    },
+    {
+      "question": "Ficou com outra dúvida?",
+      "answer": "É só escrever para contatoplannergatinhos@gmail.com."
+    }
+  ],
+  "bio": [
+    "Moro com a Aurora e o Darwin, dois irmãos da mesma ninhada que chegaram em 2026 e viraram o centro da casa. Aqui a gente passeia de guia, está acostumando os dois ao carro para viajarem junto e anota tudo: vacina, peso, ração, brincadeira e cada primeira vez.",
+    "Criei este planner para mim, porque queria um lugar só para cuidar deles com mais atenção. Ficou tão útil aqui em casa que resolvi compartilhar.",
+    "Não sou veterinária: sou tutora e aprendo todo dia. Por isso o planner serve para registrar e organizar, e as orientações de saúde vêm sempre do veterinário de vocês."
+  ],
+  "cats": [
+    {
+      "label": "a aventureira",
+      "title": "Aurora",
+      "text": "Tigrada e de peitoral rosa, se solta rápido em lugar novo e adora caminhar na guia. Carinhosa demais, ama fazer charme para pedir comida ou carinho na barriga."
+    },
+    {
+      "label": "o observador",
+      "title": "Darwin",
+      "text": "Clarinho, de olhos azuis e peitoral azul, prefere cheirar e observar tudo antes de explorar. É o mais carinhoso da casa: ama carinho na barriga e dorme no meio da cama."
+    }
+  ]
+}

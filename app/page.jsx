@@ -156,7 +156,7 @@ function About() {
 function Footer() {
   return <>
     <section className="closing"><div className="wrap"><h2>Comece 2027 com tudo dos seus gatos no lugar</h2>
-      <p className="lead">Saúde, rotina, gastos e memórias, mês a mês. Para imprimir ou usar no tablet.</p>
+      <p className="lead">Saúde, rotina, gastos e memórias, mês a mês. <br /> Para imprimir ou usar no tablet.</p>
       <Buy className="light" /></div></section>
     <div className="stripe" />
     <footer className="wrap footer"><a className="brand" href="#inicio">Planner Gatinhos 2027</a>
